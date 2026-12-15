@@ -40,6 +40,10 @@ on VoxConverse v0.3.
     VoxConverse-specific benchmark and compare on your own audio when accuracy
     is the top priority.
 
+[![Try Diarize: speaker diarization on Socialistic](https://socialistic.ai/api/embed/diarize-0fd76a?lang=en)](https://socialistic.ai/en/skill/diarize-0fd76a?utm_source=github&utm_medium=host_page&utm_campaign=20261209-audio-transcription&utm_content=badge)
+
+To check speaker segmentation and RTTM export on a 2–6 speaker clip right away, [test Diarize on your own audio online](https://socialistic.ai/en/skill/diarize-0fd76a?utm_source=github&utm_medium=host_page&utm_campaign=20261209-audio-transcription&utm_content=hyperlink) (see the >7 speaker and overlapping-speech caveats below).
+
 ## Cross-Dataset Check: AMI
 
 Preliminary AMI test-set evaluation uses 16 Mix-Headset meeting
