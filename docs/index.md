@@ -13,6 +13,8 @@ pip install diarize
 Requires Python 3.9+. All models download automatically on first use.
 `diarize` installs a compatible `torch/torchaudio` range automatically.
 
+Prefer to test a recording in the browser first? You can [run Diarize on an audio clip online](https://socialistic.ai/en/skill/diarize-0fd76a?utm_source=github&utm_medium=host_page&utm_campaign=20261209-audio-transcription&utm_content=hyperlink) and export the RTTM speaker timeline with zero setup.
+
 ```python
 from diarize import diarize
 
