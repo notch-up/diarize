@@ -44,6 +44,12 @@ pyannote numbers are self-reported from their [benchmark page](https://huggingfa
 
 ## Quick Start
 
+Want to test a short interview or small-meeting recording before installing locally?
+
+[![Try Diarize: speaker diarization on Socialistic](https://socialistic.ai/api/embed/diarize-0fd76a?lang=en)](https://socialistic.ai/en/skill/diarize-0fd76a?utm_source=github&utm_medium=readme&utm_campaign=20261209-audio-transcription&utm_content=badge)
+
+You can [run Diarize on your own audio online](https://socialistic.ai/en/skill/diarize-0fd76a?utm_source=github&utm_medium=readme&utm_campaign=20261209-audio-transcription&utm_content=hyperlink) to get speaker segments and an RTTM export, or install the Python package:
+
 ```python
 from diarize import diarize
 
